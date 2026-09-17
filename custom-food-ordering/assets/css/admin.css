@@ -1,0 +1,253 @@
+/* Custom Food Ordering System — kitchen dashboard styles. */
+
+.cfos-kitchen__live {
+	font-size: 13px;
+	color: #16a34a;
+	margin-left: 10px;
+	vertical-align: middle;
+}
+
+.cfos-kitchen__board {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+	gap: 16px;
+	margin-top: 16px;
+}
+
+.cfos-kitchen__empty {
+	color: #6b7280;
+	grid-column: 1 / -1;
+}
+
+.cfos-order-card {
+	background: #fff;
+	border: 1px solid #e2e4e7;
+	border-left: 5px solid #94a3b8;
+	border-radius: 8px;
+	padding: 14px 16px;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.cfos-order-card--pending {
+	border-left-color: #f59e0b;
+}
+
+.cfos-order-card--preparing {
+	border-left-color: #3b82f6;
+}
+
+.cfos-order-card--on_the_way {
+	border-left-color: #8b5cf6;
+}
+
+.cfos-order-card--on_the_way .cfos-order-card__status {
+	background: #ede9fe;
+	color: #5b21b6;
+}
+
+.cfos-order-card__eta {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	font-size: 13px;
+	color: #374151;
+	margin-bottom: 8px;
+}
+
+.cfos-order-card__eta .button {
+	min-height: 24px;
+	line-height: 22px;
+	padding: 0 8px;
+}
+
+.cfos-order-card__eta strong {
+	font-variant-numeric: tabular-nums;
+}
+
+.cfos-order-card__head {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 8px;
+}
+
+.cfos-order-card__status {
+	font-size: 12px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	background: #f3f4f6;
+	border-radius: 999px;
+	padding: 3px 10px;
+}
+
+.cfos-order-card--pending .cfos-order-card__status {
+	background: #fef3c7;
+	color: #92400e;
+}
+
+.cfos-order-card--preparing .cfos-order-card__status {
+	background: #dbeafe;
+	color: #1d4ed8;
+}
+
+.cfos-order-card__items {
+	margin: 0 0 10px;
+	padding-left: 18px;
+}
+
+.cfos-order-card__items small {
+	color: #6b7280;
+}
+
+.cfos-order-card__meta {
+	display: flex;
+	justify-content: space-between;
+	font-size: 13px;
+	color: #374151;
+	margin-bottom: 8px;
+}
+
+.cfos-order-card__address {
+	font-size: 13px;
+	color: #6b7280;
+	margin: 0 0 10px;
+}
+
+.cfos-order-card__payment {
+	font-size: 12.5px;
+	color: #6b7280;
+	margin-bottom: 8px;
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	flex-wrap: wrap;
+}
+
+.cfos-pay-badge {
+	font-size: 11px;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	border-radius: 999px;
+	padding: 2px 10px;
+}
+
+.cfos-pay-badge--paid {
+	background: #dcfce7;
+	color: #166534;
+}
+
+.cfos-pay-badge--pending_verification {
+	background: #fef3c7;
+	color: #92400e;
+}
+
+.cfos-pay-badge--unpaid {
+	background: #fee2e2;
+	color: #991b1b;
+}
+
+.cfos-pay-badge--cod {
+	background: #f3f4f6;
+	color: #374151;
+}
+
+.cfos-pay-screenshot img {
+	width: 42px;
+	height: 42px;
+	object-fit: cover;
+	border-radius: 6px;
+	border: 1px solid #e2e4e7;
+	display: block;
+}
+
+.cfos-order-card__actions {
+	display: flex;
+	gap: 8px;
+	flex-wrap: wrap;
+}
+
+/* Settings: gateway boxes */
+.cfos-gateway {
+	padding: 0 16px 8px;
+	margin-top: 16px;
+	max-width: 760px;
+}
+
+.cfos-gateway__head {
+	padding: 12px 0;
+	border-bottom: 1px solid #e2e4e7;
+	font-size: 14px;
+}
+
+/* Repeater tables (add-ons meta box, delivery zones) */
+.cfos-repeater td {
+	vertical-align: middle;
+}
+
+.cfos-repeater .button-link-delete {
+	border: 0;
+	background: none;
+	cursor: pointer;
+	font-size: 18px;
+	line-height: 1;
+}
+
+/* Food item meta box */
+.cfos-meta__row {
+	display: flex;
+	gap: 24px;
+	flex-wrap: wrap;
+}
+
+.cfos-shortcode-code {
+	user-select: all;
+}
+
+/* Frontend Kitchen Display ([cfos_kitchen]) — themes lack wp-admin button
+   styles, so give the board its own. */
+.cfos-kitchen-front .wrap {
+	margin: 0;
+	max-width: 100%;
+}
+
+.cfos-kitchen-front h1 {
+	font-size: 26px;
+}
+
+.cfos-kitchen-front .button {
+	display: inline-block;
+	border: 1px solid #cbd5e1;
+	background: #fff;
+	color: #1f2937;
+	border-radius: 6px;
+	padding: 6px 12px;
+	font-size: 13px;
+	font-weight: 600;
+	cursor: pointer;
+	text-decoration: none;
+	line-height: 1.4;
+}
+
+.cfos-kitchen-front .button-primary {
+	background: #2271b1;
+	border-color: #2271b1;
+	color: #fff;
+}
+
+.cfos-kitchen-front .button-link-delete {
+	border-color: transparent;
+	background: none;
+	color: #b91c1c;
+}
+
+.cfos-kitchen-front .button:disabled {
+	opacity: 0.6;
+	cursor: wait;
+}
+
+.cfos-kitchen-front .description {
+	color: #6b7280;
+	font-size: 13px;
+}
